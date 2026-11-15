@@ -3685,11 +3685,11 @@ taxonID,genus,specificEpithet,scientificNameAuthorship,namePublishedInYear,taxon
 83061,Diclidurus,isabella,"(O. Thomas, 1920)",1920,accepted,,BR-AM;BR-RO,NÃO,Mammalia,Diclidurus isabella
 51859,Diclidurus,scutatus,"W. Peters, 1869",1869,accepted,,BR-AM;BR-AP;BR-PA;BR-RO;BR-SP,NÃO,Mammalia,Diclidurus scutatus
 52558,Dicotyles,tajacu,"(Linnaeus, 1758)",1758,accepted,,BR-AC;BR-AM;BR-AP;BR-DF;BR-ES;BR-GO;BR-MG;BR-MS;BR-MT;BR-PA;BR-PR;BR-RJ;BR-RO;BR-RR;BR-RS;BR-SC;BR-SP;BR-TO,NÃO,Mammalia,Dicotyles tajacu
-38599,Didelphis,albiventris,"Lund, 1840",1840,accepted,,BR-AL;BR-BA;BR-CE;BR-DF;BR-ES;BR-GO;BR-MA;BR-MG;BR-MS;BR-MT;BR-PA;BR-PB;BR-PE;BR-PI;BR-RJ;BR-RN;BR-SE;BR-SP;BR-TO,NÃO,Mammalia,Didelphis albiventris
+38599,Didelphis,albiventris,"Lund, 1840",1840,accepted,,BR-AL;BR-BA;BR-CE;BR-DF;BR-ES;BR-GO;BR-MA;BR-MG;BR-PA;BR-PB;BR-PE;BR-PI;BR-PR;BR-RJ;BR-RN;BR-SE;BR-SP;BR-TO,NÃO,Mammalia,Didelphis albiventris
 37004,Didelphis,aurita,"Wied-Neuwied, 1826",1826,accepted,,BR-AL;BR-BA;BR-ES;BR-MG;BR-MS;BR-PB;BR-PE;BR-PR;BR-RJ;BR-RS;BR-SC;BR-SP,NÃO,Mammalia,Didelphis aurita
 24207,Didelphis,imperfecta,"Mondolfi & Pérez-Hernández, 1984",1984,accepted,,BR-AM;BR-AP;BR-PA;BR-RR,NÃO,Mammalia,Didelphis imperfecta
 32569,Didelphis,marsupialis,"Linnaeus, 1758",1758,accepted,,BR-AC;BR-AM;BR-AP;BR-MA;BR-MT;BR-PA;BR-RO;BR-RR;BR-TO,NÃO,Mammalia,Didelphis marsupialis
-241370,Didelphis,poecilotis,"J. A. Wagner, 1842",1842,accepted,,BR-AC;BR-MS;BR-MT;BR-PR;BR-RO;BR-RS;BR-SC,NÃO,Mammalia,Didelphis poecilotis
+241370,Didelphis,poecilotus,"J. A. Wagner, 1842",1842,accepted,,BR-AC;BR-MS;BR-MT;BR-PR;BR-RO;BR-RS;BR-SC,NÃO,Mammalia,Didelphis poecilotus
 63299,Dinomys,branickii,"Peters, 1873",1873,accepted,,BR-AC,NÃO,Mammalia,Dinomys branickii
 28703,Diphylla,ecaudata,"Spix, 1823",1823,accepted,,BR-AC;BR-AL;BR-AM;BR-AP;BR-BA;BR-CE;BR-DF;BR-ES;BR-GO;BR-MG;BR-MS;BR-MT;BR-PA;BR-PB;BR-PE;BR-PI;BR-PR;BR-RJ;BR-RO;BR-SC;BR-SE;BR-SP;BR-TO,NÃO,Mammalia,Diphylla ecaudata
 51128,Dryadonycteris,capixaba,"Nogueira, Lima, Peracchi & Simmons, 2012",2012,accepted,,BR-AL;BR-ES;BR-MG;BR-PE;BR-SE,SIM,Mammalia,Dryadonycteris capixaba
