@@ -6,17 +6,25 @@
 
 source("R/utils.R")
 source("R/genbank.R")
-src <- readLines("scripts/teste_consulta_marcadores.R")
-eval(parse(text = src[grep("^FILTRO <-", src):grep("^\\), collapse", src)])) # mesmo FILTRO do teste
+source("R/marcadores.R") # FILTRO validado
 
 cob <- ler_csv("data/cobertura.csv") |> filter(situacao == "com DNA")
 alvo <- cob |> select(grupo, especie, n_genbank) |>
   left_join(ler_csv("data/genbank.csv") |> select(especie, termo), by = "especie")
-msg("Contando ", nrow(alvo), " espécies")
-alvo$n_marcador <- NA_integer_
-for (i in seq_len(nrow(alvo))) {
+destino <- "validacao/marcadores/contagem.csv"
+# retoma: reaproveita as contagens já feitas
+feito <- ler_csv(destino)
+alvo <- alvo |> left_join(if (is.null(feito)) tibble(especie = character(), n_marcador = integer())
+                          else select(feito, especie, n_marcador), by = "especie")
+falta <- which(is.na(alvo$n_marcador))
+msg("Contando ", length(falta), " de ", nrow(alvo), " espécies")
+for (k in seq_along(falta)) {
+  i <- falta[k]
   alvo$n_marcador[i] <- ncbi_conta(paste0(alvo$termo[i], " AND (", FILTRO, ")"))
-  if (i %% 500 == 0) msg("  ", i, "/", nrow(alvo))
+  if (k %% 500 == 0) {
+    gravar_csv(select(alvo, -termo), destino)
+    msg("  ", k, "/", length(falta))
+  }
 }
-gravar_csv(select(alvo, -termo), "validacao/marcadores/contagem.csv")
+gravar_csv(select(alvo, -termo), destino)
 msg("Falhas: ", sum(is.na(alvo$n_marcador)))
