@@ -16,3 +16,6 @@ CLAUDE.md
 *.log
 
 **/*.quarto_ipynb
+
+# teste de marcadores: respostas da NCBI em cache
+validacao/marcadores/cache/

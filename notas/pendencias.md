@@ -21,7 +21,10 @@ Lista de trabalho anotada em 2026-11-01. Riscar ou apagar o que for feito.
 - [ ] Conferir os itens marcados **[conferir]** em `notas/literatura.md` antes de citar.
 - [ ] Mais tarde: versão para a América do Sul (ponto de partida: Šmíd 2022).
 
-Escopo decidido: **sequências de DNA depositadas (qualquer marcador) no BOLD ou no GenBank.**
+- [ ] **Cobertura por marcador e por origem** (artigo conjunto com o traqueophyDNA, decidido em
+      2026-11-30): ver `notas/artigo-marcadores.md`.
+
+Escopo do painel (o artigo vai além, ver `notas/artigo-marcadores.md`): **sequências de DNA depositadas (qualquer marcador) no BOLD ou no GenBank.**
 Genômica e eDNA ficam fora; o SRA entra só como a marca "só dados brutos".
 
 ## Pipeline
