@@ -1,0 +1,128 @@
+id,grupo,especie,situacao_painel,situacao_correta,nome_no_banco,motivo,conferido_por,data_conferencia
+A001,anfibios,Anomaloglossus tepequem,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A002,anfibios,Cycloramphus diringshofeni,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A003,anfibios,Ischnocnema epipeda,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A004,anfibios,Ischnocnema garciai,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A005,anfibios,Ischnocnema karst,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A006,anfibios,Melanophryniscus admirabilis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A007,anfibios,Melanophryniscus cambaraensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A008,anfibios,Melanophryniscus formosus,a verificar,a verificar,Melanophryniscus stelzneri,desmembramento: sequências só sob a espécie-mãe,Claude (checagem assistida),2026-12-01
+A009,anfibios,Melanophryniscus macrogranulosus,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A010,anfibios,Melanophryniscus montevidensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A011,anfibios,Paratelmatobius lutzii,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A012,anfibios,Proceratophrys sanctaritae,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A013,anfibios,Thoropa petropolitana,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A014,aves,Amadonastur lacernulatus,a verificar,com DNA,Leucopternis lacernulatus,"gênero antigo; cytb, 12S, 16S e COI no GenBank",Claude (checagem assistida),2026-12-01
+A015,aves,Campylorhamphus multostriatus,a verificar,a verificar,Campylorhamphus procurvoides,desmembramento: sequências só sob a espécie-mãe,Claude (checagem assistida),2026-12-01
+A016,aves,Crypturellus zabele,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A017,aves,Dendrocincla taunayi,a verificar,com DNA,Dendrocincla fuliginosa taunayi,"trinômio de táxon elevado a espécie; cytb, COI e 16S",Claude (checagem assistida),2026-12-01
+A018,aves,Dendrocolaptes transfasciatus,a verificar,com DNA,Dendrocolaptes picumnus transfasciatus,trinômio de táxon elevado a espécie; cytb,Claude (checagem assistida),2026-12-01
+A019,aves,Elaenia ridleyana,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A020,aves,Fregata trinitatis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A021,aves,Hydropsalis candicans,a verificar,com DNA,Eleothreptus candicans,gênero antigo; cytb,Claude (checagem assistida),2026-12-01
+A022,aves,Myrmotherula fluminensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A023,aves,Onychorhynchus swainsoni,a verificar,a verificar,Onychorhynchus coronatus,desmembramento: sequências só sob a espécie-mãe,Claude (checagem assistida),2026-12-01
+A024,aves,Phaethornis major,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A025,aves,Phaethornis margarettae,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A026,aves,Piculus paraensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A027,aves,Piculus polyzonus,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A028,aves,Psophia dextralis,a verificar,a verificar,Psophia viridis,"desmembramento: sequências só sob a espécie-mãe (o NCBI tem dextralis como subespécie, sem registro)",Claude (checagem assistida),2026-12-01
+A029,aves,Psophia interjecta,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A030,aves,Psophia obscura,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A031,aves,Pyriglena pernambucensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A032,aves,Pyrrhura anerythra,a verificar,a verificar,Pyrrhura lepida; Pyrrhura perlata,desmembramento: sequências só sob as espécies-mãe,Claude (checagem assistida),2026-12-01
+A033,aves,Pyrrhura coerulescens,a verificar,a verificar,Pyrrhura lepida,desmembramento; o painel liga por engano os sinônimos de Sporophila caerulescens,Claude (checagem assistida),2026-12-01
+A034,aves,Pyrrhura pallescens,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A035,aves,Sclerurus cearensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A036,aves,Sclerurus macconnelli,a verificar,com DNA,Sclerurus mexicanus macconnelli,trinômio de táxon elevado a espécie; cytb,Claude (checagem assistida),2026-12-01
+A037,aves,Scytalopus gonzagai,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A038,aves,Sporophila beltoni,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A039,aves,Trogon muriciensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A040,aves,Urubitinga coronata,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A041,aves,Vireo gracilirostris,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A042,aves,Xiphocolaptes carajaensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A043,mamiferos,Cavia intermedia,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A044,mamiferos,Hylaeamys oniscus,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A045,mamiferos,Leontopithecus caissara,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A046,mamiferos,Leopardus braccatus,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A047,mamiferos,Leopardus munoai,a verificar,a verificar,Leopardus colocola,"desmembramento: o NCBI tem o táxon, sem registro; sequências sob a espécie-mãe",Claude (checagem assistida),2026-12-01
+A048,mamiferos,Monodelphis vossi,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A049,mamiferos,Oxymycterus caparaoe,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A050,repteis,Alopoglossus collii,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A051,repteis,Ameivula cipoensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A052,repteis,Amphisbaena acangaoba,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A053,repteis,Amphisbaena arda,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A054,repteis,Amphisbaena carvalhoi,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A055,repteis,Amphisbaena heathi,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A056,repteis,Amphisbaena kiriri,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A057,repteis,Amphisbaena littoralis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A058,repteis,Amphisbaena metallurga,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A059,repteis,Amphisbaena nigricauda,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A060,repteis,Amphisbaena persephone,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A061,repteis,Amphisbaena sanctaeritae,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A062,repteis,Amphisbaena supernumeraria,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A063,repteis,Atractus caete,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A064,repteis,Atractus ronnie,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A065,repteis,Atractus thalesdelemai,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A066,repteis,Bothrops germanoi,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A067,repteis,Bothrops jabrensis,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A068,repteis,Phalotris multipunctatus,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A069,repteis,Philodryas livida,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A070,repteis,Urostrophus undulatus,a verificar,sem DNA,,"nada montado sob o nome, sinônimos, nomes do NCBI e gêneros antigos",Claude (checagem assistida),2026-12-01
+A071,anfibios,Crossodactylus boulengeri,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A072,anfibios,Crossodactylus dispar,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A073,anfibios,Crossodactylus franciscanus,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A074,anfibios,Hylodes glaber,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A075,anfibios,Hylodes mertensi,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A076,anfibios,Phrynomedusa vanzolinii,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A077,anfibios,Sphaenorhynchus bromelicola,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A078,aves,Campylopterus calcirupicola,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A079,aves,Clytoctantes atrogularis,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A080,aves,Cnipodectes superrufus,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A081,aves,Conothraupis mesoleuca,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A082,aves,Cyphorhinus griseolateralis,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A083,aves,Formicivora erythronotos,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A084,aves,Glaucis dohrnii,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A085,aves,Hemitriccus kaempferi,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A086,aves,Hemitriccus mirandae,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A087,aves,Iodopleura pipra,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A088,aves,Leptodon forbesi,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A089,aves,Lipaugus conditus,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A090,aves,Lophornis gouldii,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A091,aves,Merulaxis stresemanni,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A092,aves,Nemosia rourei,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A093,aves,Ortalis remota,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A094,aves,Phyllomyias reiseri,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A095,aves,Phylloscartes ceciliae,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A096,aves,Phylloscartes roquettei,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A097,aves,Terenura sicki,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A098,aves,Thripophaga macroura,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A099,aves,Touit melanonotus,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A100,aves,Touit surdus,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A101,mamiferos,Callicebus barbarabrownae,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A102,mamiferos,Gyldenstolpia planaltensis,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A103,mamiferos,Juscelinomys candango,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A104,repteis,Apostolepis arenaria,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A105,repteis,Apostolepis phillipsi,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A106,repteis,Apostolepis quirogai,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A107,repteis,Apostolepis striata,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A108,repteis,Apostolepis thalesdelemai,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A109,repteis,Apostolepis vittata,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A110,repteis,Bachia didactyla,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A111,repteis,Bachia psamophila,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A112,repteis,Caaeteboia gaeli,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A113,repteis,Calamodontophis ronaldoi,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A114,repteis,Ditaxodon taeniatus,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A115,repteis,Echinanthera cephalomaculata,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A116,repteis,Glaucomastix itabaianensis,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A117,repteis,Gymnodactylus vanzolinii,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A118,repteis,Heterodactylus lundii,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A119,repteis,Heterodactylus septentrionalis,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A120,repteis,Leposternon kisteumacheri,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A121,repteis,Leposternon maximum,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A122,repteis,Leposternon mineiro,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A123,repteis,Leposternon octostegum,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A124,repteis,Leposternon scutigerum,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A125,repteis,Ophiodes enso,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A126,repteis,Placosoma cipoense,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01
+A127,repteis,Placosoma limaverdorum,sem DNA,sem DNA,,confere: nada montado no NCBI nem no BOLD,Claude (checagem assistida),2026-12-01

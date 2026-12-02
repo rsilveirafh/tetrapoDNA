@@ -13,6 +13,8 @@
 #
 # Uso: Rscript scripts/confere_amostra.R
 # Saída: validacao/checagem.csv (uma linha por espécie, evidências em texto).
+# Outra lista: AMOSTRA=<csv de entrada> SAIDA=<csv de saída>. Com BOLD_PARQUET
+# (Data Package), o BOLD é contado no arquivo local, sem a API.
 
 for (f in c("utils", "genbank")) source(file.path("R", paste0(f, ".R")), encoding = "UTF-8")
 
@@ -65,7 +67,21 @@ titulos_nuccore <- function(termo, n = 5) {
 # minuto), sem novas tentativas, e a checagem para de consultar o BOLD no primeiro
 # 403 ou 429. Checagem grande deve usar os Data Packages do BOLD, não a API.
 .bold_parou <- FALSE
+.bold_local <- NULL
+if (nzchar(Sys.getenv("BOLD_PARQUET"))) {
+  con <- DBI::dbConnect(duckdb::duckdb(shared_home = FALSE))
+  .bold_local <- DBI::dbGetQuery(con, sprintf(
+    "SELECT genus, species, count(*)::INTEGER AS n FROM read_parquet('%s')
+     WHERE species IS NOT NULL AND species <> '' GROUP BY genus, species", Sys.getenv("BOLD_PARQUET")))
+  DBI::dbDisconnect(con, shutdown = TRUE)
+}
 bold_conta <- function(query) {
+  if (!is.null(.bold_local)) {
+    campo <- sub("^tax:(species|genus):.*$", "\\1", query)
+    valor <- sub("^tax:(species|genus):", "", query)
+    d <- .bold_local[which(.bold_local[[campo]] == valor), ]
+    return(setNames(d$n, d$species))
+  }
   if (.bold_parou) return(integer())
   resp <- tryCatch(
     request(BOLD) |> req_user_agent(user_agent_txt()) |> req_timeout(120) |>
@@ -125,7 +141,9 @@ confere <- function(especie, sinonimos, familia, situacao) {
   )
 }
 
-amostra <- ler_csv("validacao/amostra.csv", col_types = cols(.default = col_character()))
+ENTRADA <- Sys.getenv("AMOSTRA", "validacao/amostra.csv")
+SAIDA <- Sys.getenv("SAIDA", "validacao/checagem.csv")
+amostra <- ler_csv(ENTRADA, col_types = cols(.default = col_character()))
 limite <- as.integer(commandArgs(TRUE)[1])
 if (!is.na(limite)) amostra <- slice(amostra, c(1:limite, 101:(100 + limite)))
 msg("Conferindo ", nrow(amostra), " espécies (chave NCBI: ", nzchar(ncbi_chave()), ")")
@@ -137,5 +155,5 @@ res <- purrr::pmap(select(amostra, especie, sinonimos_buscados, familia, situaca
 }) |> bind_rows()
 out <- bind_cols(select(amostra, id, grupo, familia, especie, situacao_painel, observacao, sinonimos_buscados, n_bold, n_genbank), res) |>
   mutate(conferido_em = hoje())
-gravar_csv(out, "validacao/checagem.csv")
-msg("Pronto: validacao/checagem.csv")
+gravar_csv(out, SAIDA)
+msg("Pronto: ", SAIDA)

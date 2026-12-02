@@ -163,4 +163,55 @@ Leituras e ressalvas:
 - `primeiro_marcador` é a data do primeiro depósito **de um dos 4 marcadores**, não do primeiro DNA
   de qualquer tipo. Para "tempo entre a descrição e o primeiro DNA" falta uma passada própria.
 - As ameaçadas estão aqui no nível da lista do painel (inclui subespécies "(ssp.)", que contam pela
-  espécie). Conferir antes de publicar.
+  espécie). Conferidas na seção seguinte: usar aquela tabela.
+
+## Conferência das ameaçadas (2026-12-01)
+
+`scripts/confere_ameacadas.R` (depois das duas passadas) refaz as três camadas das ameaçadas da
+Portaria MMA 1.704/2026 (CR/EN/VU) com três correções. Saída por espécie em
+`validacao/marcadores/ameacadas.csv`.
+
+1. **Casamento com a Portaria.** 5 táxons da Portaria não casavam com o painel pelo nome. Dois são
+   a mesma espécie com outra grafia ou gênero e entram: *Leposternon maximus* (EN) = *L. maximum*
+   (sem DNA) e *Anisolepis undulatus* (VU) = *Urostrophus undulatus* (mesma autoria e UF; conferir).
+   Ficam de fora, a conferir: *Bokermannohyla napolii* (sinônimo de *B. ravida* no painel),
+   *Trinomys minor* (no GenBank como *T. albispinus minor*) e *Platyrinchus niveigularis* (sem
+   espécie no painel).
+2. **As 127 ameaçadas "sem DNA" ou "a verificar"** passaram pela checagem da validação
+   (`scripts/confere_amostra.R` com `AMOSTRA`, `SAIDA` e `BOLD_PARQUET`, que conta o BOLD no Data
+   Package, sem a API). Julgamento em `validacao/marcadores/ameacadas_sem_dna_julgamento.csv`
+   (Claude, checagem assistida; falta auditoria humana):
+   - as 57 "sem DNA" se confirmam (nada montado no NCBI nem no BOLD; algumas só com SRA);
+   - das 70 "a verificar": 58 sem DNA, 5 com DNA sob gênero antigo ou trinômio (*Amadonastur
+     lacernulatus*, *Dendrocincla taunayi*, *Dendrocolaptes transfasciatus*, *Hydropsalis
+     candicans*, *Sclerurus macconnelli*) e 7 desmembramentos que seguem "a verificar" (sequências
+     só sob a espécie-mãe: *Melanophryniscus formosus*, *Campylorhamphus multostriatus*,
+     *Onychorhynchus swainsoni*, *Pyrrhura anerythra*, *P. coerulescens*, *Psophia dextralis*,
+     *Leopardus munoai*). As 5 com DNA entram com os marcadores do nome antigo (só GenBank).
+3. **Subespécies.** 41 espécies só entram porque uma subespécie está na Portaria (40 aves, 1
+   mamífero; 48 subespécies). Só 2 das 48 têm sequência dos 4 marcadores sob o próprio nome
+   (*Xiphorhynchus guttatoides gracilirostris*, *Phlegopsis nigromaculata confinis*; nenhuma no BOLD;
+   `validacao/marcadores/ameacadas_subespecies.csv`). Contar pela espécie infla a cobertura: essas
+   espécies são comuns e bem amostradas (97,6% com DNA). Vão num grupo à parte.
+
+Camadas (%; entre parênteses, o melhor caso, com as 7 "a verificar" contando como tendo tudo):
+
+| Recorte | Espécies | 1. qualquer DNA | 2. algum dos 4 | 3. dos 4, do Brasil |
+|---|---|---|---|---|
+| Como estava (sem conferir) | 513 | 75,6 | 70,4 | 39,8 |
+| **Espécie listada** | **474** | **74,5 (75,9)** | **69,6 (71,1)** | **38,2 (39,7)** |
+| anfíbios | 58 | 65,5 (67,2) | 65,5 (67,2) | 55,2 (56,9) |
+| aves | 193 | 76,2 (78,8) | 69,4 (72,0) | 21,8 (24,4) |
+| mamíferos | 100 | 90,0 (91,0) | 85,0 (86,0) | 67,0 (68,0) |
+| répteis | 123 | 63,4 | 59,3 | 32,5 |
+| Só subespécie listada | 41 | 97,6 | 87,8 | 61,0 |
+
+Leituras:
+- Os números gerais mudam pouco (−1 a −1,6 ponto) e a incerteza que sobra é pequena (±1,5 ponto).
+  A antiga faixa de 69 "a verificar" (até +13 pontos na camada 1) caiu para 7.
+- Nas **aves**, tirar as subespécies piora a camada 3: 21,8% das aves ameaçadas listadas como espécie
+  têm marcador de amostra do Brasil (era 27,5%).
+- Para o artigo, usar o recorte "espécie listada" e citar as subespécies à parte.
+
+Achados que são do painel (ver `notas/pendencias.md`): `R/ameaca.R` não usa sinônimos nem grafias para
+casar a Portaria; *Pyrrhura coerulescens* herda por engano os sinônimos de *Sporophila caerulescens*.

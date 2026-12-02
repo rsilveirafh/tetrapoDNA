@@ -29,6 +29,12 @@ Genômica e eDNA ficam fora; o SRA entra só como a marca "só dados brutos".
 
 ## Pipeline
 
+- [ ] **Casar a Portaria MMA 1.704/2026 por sinônimo e grafia** (`R/ameaca.R` casa só pelo nome):
+      ficam de fora *Leposternon maximus* (EN; no painel *L. maximum*), *Anisolepis undulatus* (VU;
+      *Urostrophus undulatus*?), *Bokermannohyla napolii* (VU; sinônimo de *B. ravida*), *Trinomys
+      minor* e *Platyrinchus niveigularis* (VU). Ver `notas/artigo-marcadores.md`, conferência das ameaçadas.
+- [ ] **Sinônimo errado:** *Pyrrhura coerulescens* recebe "Sporophila caerulescens, Pyrrhula
+      caerulescens" e por isso aparece com "sequências só sob nome alternativo".
 - [ ] **Epíteto em gêneros antigos:** buscar no GenBank o epíteto dentro da família (como em
       `scripts/confere_amostra.R`) e listar os nomes candidatos na observação, como sinal de "a
       verificar". Excluir candidatos que são espécies válidas da própria lista (ex.: *Mionectes

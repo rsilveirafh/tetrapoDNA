@@ -1,0 +1,516 @@
+grupo,especie,categoria_ameaca,nivel,casado_a_mao,situacao,nome_no_banco,situacao_conferida,c1,c2,c3,duvida
+anfibios,Anomaloglossus apiau,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Anomaloglossus tepequem,CR (PE),espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Brachycephalus mirissimus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+anfibios,Brachycephalus pernix,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Brachycephalus quiririensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Ischnocnema epipeda,CR (PE),espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Ischnocnema garciai,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Ischnocnema karst,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Ischnocnema manezinho,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+anfibios,Melanophryniscus admirabilis,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Melanophryniscus biancae,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+anfibios,Melanophryniscus cambaraensis,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Melanophryniscus formosus,VU,espécie,FALSE,a verificar,Melanophryniscus stelzneri,a verificar,FALSE,FALSE,FALSE,TRUE
+anfibios,Melanophryniscus klappenbachi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+anfibios,Melanophryniscus macrogranulosus,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Melanophryniscus montevidensis,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Melanophryniscus setiba,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Rhinella casconi,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Ceratophrys ornata,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+anfibios,Euparkerella robusta,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Holoaden bradei,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Cycloramphus diringshofeni,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Cycloramphus faustoi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Cycloramphus stejnegeri,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Thoropa lutzi,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Thoropa petropolitana,CR (PE),espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Adelophryne maranguapensis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Boana buriti,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Bokermannohyla vulcaniae,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Julianus pinimus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Nyctimantis pomba,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Ololygon alcatraz,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Ololygon faivovichi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Ololygon muriciensis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Ololygon peixotoi,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Sphaenorhynchus bromelicola,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Sphaenorhynchus cammaeus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Sphaenorhynchus canga,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Xenohyla truncata,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Crossodactylus boulengeri,CR (PE),espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Crossodactylus dantei,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Crossodactylus dispar,CR (PE),espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Crossodactylus franciscanus,CR (PE),espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Hylodes glaber,CR (PE),espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Hylodes magalhaesi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Hylodes mertensi,CR,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Hylodes sazimai,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Crossodactylodes itambe,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Crossodactylodes izecksohni,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Paratelmatobius lutzii,CR (PE),espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Physalaemus soaresi,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Chiasmocleis alagoana,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Proceratophrys ararype,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+anfibios,Proceratophrys palustris,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Proceratophrys sanctaritae,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Phrynomedusa marginata,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+anfibios,Phrynomedusa vanzolinii,CR (PE),espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+anfibios,Pithecopus rusticus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Amadonastur lacernulatus,VU,espécie,FALSE,a verificar,Leucopternis lacernulatus,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Circus cinereus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Leptodon forbesi,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Urubitinga coronata,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Mergus octosetaceus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Malacoptila minor,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Monasa morphoeus,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Burhinus bistriatus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Capito dayi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Hydropsalis candicans,EN,espécie,FALSE,a verificar,Eleothreptus candicans,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Granatellus pelzelni,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Charadrius wilsonia,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Columbina cyanopis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Paraclaravis geoffroyi,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Conopophaga cearae,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Conopophaga lineata,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Cyanocorax hafferi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Cotinga maculata,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Lipaugus conditus,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Procnias averano,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Xipholena atropurpurea,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Xipholena lamellipennis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Aburria cujubi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Aburria jacutinga,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Crax blumenbachii,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Crax fasciolata,CR (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Crax globulosa,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Ortalis remota,CR,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Penelope jacucaca,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Penelope pileata,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Penelope superciliaris,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Neomorphus geoffroyi,CR (PE) (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Neomorphus squamiger,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Campylorhamphus cardosoi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Campylorhamphus multostriatus,VU,espécie,FALSE,a verificar,Campylorhamphus procurvoides,a verificar,FALSE,FALSE,FALSE,TRUE
+aves,Campylorhamphus trochilirostris,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Dendrexetastes paraensis,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Dendrocincla merula,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Dendrocincla taunayi,EN,espécie,FALSE,a verificar,Dendrocincla fuliginosa taunayi,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Dendrocolaptes medius,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Dendrocolaptes retentus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Dendrocolaptes transfasciatus,VU,espécie,FALSE,a verificar,Dendrocolaptes picumnus transfasciatus,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Hylexetastes uniformis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Lepidocolaptes wagleri,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Xiphocolaptes carajaensis,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Xiphocolaptes falcirostris,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Xiphorhynchus atlanticus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Xiphorhynchus guttatoides,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Diomedea dabbenena,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Diomedea epomophora,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Diomedea exulans,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Diomedea sanfordi,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Thalassarche chlororhynchos,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Micrastur mintoni,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Chamaeza nobilis,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Fregata minor,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Fregata trinitatis,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Spinus yarrellii,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Acrobatornis fonsecai,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Anabazenops dorsalis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Asthenes luizae,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Automolus lammi,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Cinclodes espinhacensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Coryphistera alaudina,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Leptasthenura platensis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Synallaxis infuscata,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Synallaxis kollari,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Syndactyla ucayalae,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Thripophaga macroura,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Grallaria varia,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Hylopezus ochroleucus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Hylopezus paraensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Hylopezus whittakeri,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Anumara forbesi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Cacicus koepckeae,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Sterna dougallii,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Sterna hirundinacea,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Thalasseus acuflavidus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Thalasseus maximus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Momotus momota,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Anthus nattereri,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Nyctibius aethereus,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Nyctibius leucopterus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Odontophorus capueira,CR (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Onychorhynchus swainsoni,VU,espécie,FALSE,a verificar,Onychorhynchus coronatus,a verificar,FALSE,FALSE,FALSE,TRUE
+aves,Oxyruncus cristatus,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Arremonops conirostris,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Phaethon aethereus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Phaethon lepturus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Celeus flavus,CR (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Celeus galeatus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Celeus obrieni,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Celeus torquatus,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Piculus paraensis,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Piculus polyzonus,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Antilophia bokermanni,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Lepidothrix iris,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Lepidothrix vilasboasi,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Neopelma aurifrons,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Calyptura cristata,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Platyrinchus leucoryphus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Procellaria aequinoctialis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pterodroma arminjoniana,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pterodroma deserta,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pterodroma incerta,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pterodroma madeira,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Puffinus lherminieri,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Amazona pretrei,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Amazona rhodocorytha,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Amazona vinacea,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Anodorhynchus hyacinthinus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Anodorhynchus leari,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Aratinga solstitialis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Cyanopsitta spixii,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Guaruba guarouba,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pionus reichenowi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pyrilia vulturina,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Pyrrhura amazonum,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pyrrhura anerythra,VU,espécie,FALSE,a verificar,Pyrrhura lepida; Pyrrhura perlata,a verificar,FALSE,FALSE,FALSE,TRUE
+aves,Pyrrhura coerulescens,VU,espécie,FALSE,a verificar,Pyrrhura lepida,a verificar,FALSE,FALSE,FALSE,TRUE
+aves,Pyrrhura cruentata,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pyrrhura griseipectus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pyrrhura leucotis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pyrrhura molinae,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pyrrhura pallescens,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Pyrrhura perlata,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Pyrrhura pfrimeri,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Touit melanonotus,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Touit surdus,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Psophia dextralis,VU,espécie,FALSE,a verificar,Psophia viridis,a verificar,FALSE,FALSE,FALSE,TRUE
+aves,Psophia interjecta,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Psophia obscura,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Psophia viridis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Laterallus xenopterus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Pteroglossus bitorquatus,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Eleoscytalopus psychopompus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Merulaxis stresemanni,CR,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Scytalopus diamantinensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Scytalopus gonzagai,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Scytalopus iraiensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Scytalopus novacapitalis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Cnipodectes superrufus,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Hemitriccus kaempferi,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Hemitriccus mirandae,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Phylloscartes ceciliae,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Phylloscartes roquettei,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Poecilotriccus albifacies,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Geositta poeciloptera,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Sclerurus caudacutus,CR (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Sclerurus cearensis,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Sclerurus macconnelli,EN (ssp.),só subespécie,FALSE,a verificar,Sclerurus mexicanus macconnelli,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Calidris canutus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Calidris pusilla,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Calidris subruficollis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Limnodromus griseus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Numenius hudsonicus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Megascops alagoensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Pulsatrix perspicillata,CR (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Sula sula,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Clytoctantes atrogularis,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Dysithamnus plumbeus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Epinecrophylla dentei,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Formicivora acutirostris,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Formicivora erythronotos,CR,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Formicivora grantsaui,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Formicivora iheringi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Formicivora littoralis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Formicivora paludicola,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Hypocnemis hypoxantha,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Hypocnemis ochrogyna,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Hypocnemis striata,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Myrmoderus ruficauda,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Myrmotherula fluminensis,CR (PE),espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Myrmotherula minor,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Myrmotherula oreni,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Myrmotherula snowi,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Myrmotherula urosticta,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Phlegopsis borbae,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Phlegopsis nigromaculata,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Pyriglena atra,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Pyriglena pernambucensis,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Rhegmatorhina gymnops,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Rhegmatorhina hoffmannsi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Rhopornis ardesiacus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Terenura sicki,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Thamnomanes caesius,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Thamnophilus aethiops,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Thamnophilus caerulescens,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Thamnophilus nigrocinereus,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Conothraupis mesoleuca,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Coryphaspiza melanotis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Gubernatrix cristata,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Nemosia rourei,CR,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Sporophila beltoni,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Sporophila falcirostris,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Sporophila frontalis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Sporophila maximiliani,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Sporophila melanogaster,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Sporophila nigrorufa,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Tangara cyanocephala,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Tangara fastuosa,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Tangara velia,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Crypturellus zabele,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Nothura minor,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Taoniscus nanus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Tinamus tao,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Iodopleura pipra,EN (ssp.),só subespécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Laniisoma elegans,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Schiffornis turdina,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Augastes lumachella,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Campylopterus calcirupicola,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Colibri delphinae,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Discosura langsdorffi,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Glaucis dohrnii,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Lophornis gouldii,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Phaethornis major,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Phaethornis margarettae,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Thalurania watertonii,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Cyphorhinus griseolateralis,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Trogon collaris,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Trogon muriciensis,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Cichlopsis leucogenys,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Alectrurus tricolor,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Attila spadiceus,EN (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Contopus nigrescens,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Elaenia ridleyana,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Heteroxolmis dominicanus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Knipolegus franciscanus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+aves,Phyllomyias reiseri,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Serpophaga hypoleuca,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+aves,Stigmatura napensis,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+aves,Vireo gracilirostris,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+aves,Xenops minutus,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Alouatta belzebul,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Alouatta caraya,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Alouatta discolor,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Alouatta guariba,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Alouatta ululata,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Ateles belzebuth,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Ateles chamek,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Ateles marginatus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Brachyteles arachnoides,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Brachyteles hypoxanthus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Lagothrix lagothricha,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Eubalaena australis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Balaenoptera borealis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Balaenoptera musculus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Balaenoptera physalus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Bradypus torquatus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Atelocynus microtis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Chrysocyon brachyurus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Speothos venaticus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Cavia intermedia,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Kerodon acrobata,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Callithrix aurita,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Callithrix flaviceps,CR,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+mamiferos,Cebus kaapori,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leontopithecus caissara,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Leontopithecus chrysomelas,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leontopithecus chrysopygus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leontopithecus rosalia,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Saguinus bicolor,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Saimiri vanzolinii,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Sapajus cay,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Sapajus flavius,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Sapajus libidinosus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Sapajus robustus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Sapajus xanthosternos,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Blastocerus dichotomus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Mazama nana,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Ozotoceros bezoarticus,VU (ssp.),só subespécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Priodontes maximus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Tolypeutes tricinctus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Cerradomys goytaca,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Deltamys araucaria,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+mamiferos,Euryoryzomys lamia,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Gyldenstolpia planaltensis,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Hylaeamys oniscus,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Juscelinomys candango,CR (PE),espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Microakodontomys transitorius,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Oxymycterus caparaoe,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Phaenomys ferrugineus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Rhipidomys cariri,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Thalpomys lasiotis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Ctenomys bicolor,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Ctenomys flamarioni,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Ctenomys ibicuiensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Ctenomys lami,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Ctenomys minutus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Cyclopes rufus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+mamiferos,Sotalia fluviatilis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Sotalia guianensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Tursiops gephyreus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+mamiferos,Monodelphis vossi,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Callistomys pictus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Phyllomys brasiliensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Phyllomys centralis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Phyllomys unicolor,CR (PE),espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Trinomys eliasi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Trinomys moojeni,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Trinomys yonenagae,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Coendou speratus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Herpailurus yagouaroundi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leopardus braccatus,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Leopardus geoffroyi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leopardus guttulus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leopardus munoai,CR,espécie,FALSE,a verificar,Leopardus colocola,a verificar,FALSE,FALSE,FALSE,TRUE
+mamiferos,Leopardus tigrinus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Leopardus wiedii,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Panthera onca,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Furipterus horrens,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Inia araguaiaensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Inia geoffrensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Pteronura brasiliensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Myrmecophaga tridactyla,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Natalus macrourus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Otaria flavescens,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Lonchophylla bokermanni,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Lonchophylla dekeyseri,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Physeter macrocephalus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Callicebus barbarabrownae,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+mamiferos,Callicebus coimbrai,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+mamiferos,Callicebus nigrifrons,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Callicebus personatus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Chiropotes satanas,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Chiropotes utahickae,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Plecturocebus bernhardi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Plecturocebus brunneus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Plecturocebus grovesi,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Pontoporia blainvillei,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Tapirus terrestris,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+mamiferos,Tayassu pecari,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Trichechus inunguis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+mamiferos,Trichechus manatus,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Alopoglossus collii,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena acangaoba,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena arda,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena arenaria,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Amphisbaena bahiana,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Amphisbaena carli,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Amphisbaena carvalhoi,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena heathi,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena kiriri,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena leucocephala,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Amphisbaena littoralis,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena metallurga,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena nigricauda,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena persephone,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena ridleyi,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Amphisbaena sanctaeritae,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena saxosa,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Amphisbaena supernumeraria,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Amphisbaena tiaraju,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Amphisbaena uroxena,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Leposternon kisteumacheri,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Leposternon maximum,EN,espécie,TRUE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Leposternon mineiro,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Leposternon octostegum,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Leposternon scutigerum,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Dactyloa nasofrontalis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+repteis,Dactyloa pseudotigrina,CR,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+repteis,Corallus cropanii,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Acanthochelys macrocephala,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Phrynops williamsi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Ranacephala hogei,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Caretta caretta,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Eretmochelys imbricata,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Lepidochelys olivacea,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Dermochelys coriacea,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Ophiodes enso,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Apostolepis arenaria,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Apostolepis gaboi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+repteis,Apostolepis phillipsi,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Apostolepis quirogai,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Apostolepis striata,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Apostolepis thalesdelemai,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Apostolepis vittata,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Atractus caete,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Atractus ronnie,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Atractus thalesdelemai,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Caaeteboia gaeli,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Calamodontophis ronaldoi,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Chlorosoma laticeps,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Ditaxodon taeniatus,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Echinanthera cephalomaculata,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Helicops boitata,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Phalotris lativittatus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Phalotris multipunctatus,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Philodryas livida,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Rodriguesophis chui,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Rodriguesophis scriptorcibatus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Acratosaura spinosa,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Alexandresaurus camacan,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Anotosaura collaris,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Bachia didactyla,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Bachia psamophila,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Calyptommatus leiolepis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Calyptommatus nicterus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Calyptommatus sinebrachiatus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Caparaonia itaiquara,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Colobodactylus dalcyanus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Heterodactylus lundii,VU,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Heterodactylus septentrionalis,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Leposoma annectans,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Leposoma baturitensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Leposoma nanodactylus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Leposoma puk,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Leposoma sinepollex,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Marinussaurus curupira,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Placosoma cipoense,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Placosoma limaverdorum,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Procellosaurinus tetradactylus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Psilops mucugensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Psilops seductus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Scriptosaura catimbau,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Enyalius brasiliensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Enyalius capetinga,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Enyalius erythroceneus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Urostrophus undulatus,VU,espécie,TRUE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Liolaemus arambarensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Liolaemus lutzae,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Liolaemus occipitalis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Gymnodactylus vanzolinii,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Homonota uruguayensis,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Podocnemis sextuberculata,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Brasiliscincus caissara,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Trachylepis atlantica,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Coleodactylus elizae,CR,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+repteis,Coleodactylus natalensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Ameiva jacuba,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Ameiva parecis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Ameivula cipoensis,EN,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Contomastix vacariensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Glaucomastix abaetensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Glaucomastix cyanura,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Glaucomastix itabaianensis,EN,espécie,FALSE,sem DNA,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Glaucomastix littoralis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,FALSE,FALSE,FALSE
+repteis,Kentropyx viridistriga,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Chelonoidis carbonarius,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Chelonoidis denticulatus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Eurolophosaurus amathites,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Eurolophosaurus divaricatus,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Stenocercus azureus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Stenocercus quinarius,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Tropidurus callathelys,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Tropidurus chromatops,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Tropidurus erythrocephalus,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Tropidurus hygomi,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Tropidurus mucujensis,EN,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Bothrops alcatraz,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Bothrops germanoi,VU,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Bothrops insularis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Bothrops itapetiningae,VU,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Bothrops jabrensis,CR,espécie,FALSE,a verificar,,sem DNA,FALSE,FALSE,FALSE,FALSE
+repteis,Bothrops muriciensis,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,TRUE,FALSE
+repteis,Bothrops otavioi,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE
+repteis,Bothrops sazimai,CR,espécie,FALSE,com DNA,,com DNA,TRUE,TRUE,FALSE,FALSE

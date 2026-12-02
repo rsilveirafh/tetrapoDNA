@@ -1,0 +1,128 @@
+id,grupo,familia,especie,situacao_painel,observacao,sinonimos_buscados,n_bold,n_genbank
+A001,anfibios,Aromobatidae,Anomaloglossus tepequem,a verificar,nome não encontrado no CTFB (sinônimos não conferidos); o gênero tem 74.876 registros no GenBank,,0,0
+A002,anfibios,Cycloramphidae,Cycloramphus diringshofeni,a verificar,o gênero tem 648 registros no GenBank,,0,0
+A003,anfibios,Brachycephalidae,Ischnocnema epipeda,a verificar,o gênero tem 2.160 registros no GenBank; sinônimos buscados: Eleutherodactylus epipedus; 20 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD,Eleutherodactylus epipedus,0,0
+A004,anfibios,Brachycephalidae,Ischnocnema garciai,a verificar,o gênero tem 2.160 registros no GenBank; 20 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD,,0,0
+A005,anfibios,Brachycephalidae,Ischnocnema karst,a verificar,o gênero tem 2.160 registros no GenBank; 20 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD,,0,0
+A006,anfibios,Bufonidae,Melanophryniscus admirabilis,a verificar,o gênero tem 1.339 registros no GenBank,,0,0
+A007,anfibios,Bufonidae,Melanophryniscus cambaraensis,a verificar,o gênero tem 1.339 registros no GenBank,,0,0
+A008,anfibios,Bufonidae,Melanophryniscus formosus,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); há sequências só sob nome alternativo; nome não encontrado no CTFB (sinônimos não conferidos); o gênero tem 1.339 registros no GenBank,Melanophryniscus dorsalis,0,9
+A009,anfibios,Bufonidae,Melanophryniscus macrogranulosus,a verificar,o gênero tem 1.339 registros no GenBank,,0,0
+A010,anfibios,Bufonidae,Melanophryniscus montevidensis,a verificar,o nome aparece em 9 registro(s) do GenBank fora do campo Organism; o gênero tem 1.339 registros no GenBank; sinônimos buscados: Phryniscus montevidensis,Phryniscus montevidensis,0,0
+A011,anfibios,Leptodactylidae,Paratelmatobius lutzii,a verificar,o gênero tem 813 registros no GenBank,,0,0
+A012,anfibios,Odontophrynidae,Proceratophrys sanctaritae,a verificar,o gênero tem 2.179 registros no GenBank,,0,0
+A013,anfibios,Cycloramphidae,Thoropa petropolitana,a verificar,"o gênero tem 901 registros no GenBank; sinônimos buscados: Borborocoetes petropolitanus, Eleutherodactylus petropolitanus, Elosia petropolitanus, Eupsophus petropolitanus, Hylodes petropolitanus","Borborocoetes petropolitanus, Eleutherodactylus petropolitanus, Elosia petropolitanus, Eupsophus petropolitanus, Hylodes petropolitanus",0,0
+A014,aves,Accipitridae,Amadonastur lacernulatus,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A015,aves,Dendrocolaptidae,Campylorhamphus multostriatus,a verificar,há sequências só sob nome alternativo (BOLD: Campylorhamphus procurvoides),Campylorhamphus procurvoides,5,56
+A016,aves,Tinamidae,Crypturellus zabele,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); 3 registro(s) do gênero coletados no Brasil sem identificação até espécie no BOLD,,0,0
+A017,aves,Dendrocolaptidae,Dendrocincla taunayi,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 823 registros no GenBank,,0,0
+A018,aves,Dendrocolaptidae,Dendrocolaptes transfasciatus,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 969 registros no GenBank,,0,0
+A019,aves,Tyrannidae,Elaenia ridleyana,a verificar,"o gênero tem 1.417 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A020,aves,Fregatidae,Fregata trinitatis,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 709 registros no GenBank,,0,0
+A021,aves,Caprimulgidae,Hydropsalis candicans,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A022,aves,Thamnophilidae,Myrmotherula fluminensis,a verificar,"o gênero tem 1.120 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A023,aves,Onychorhynchidae,Onychorhynchus swainsoni,a verificar,há sequências só sob nome alternativo (BOLD: Onychorhynchus coronatus),Onychorhynchus coronatus,26,68
+A024,aves,Trochilidae,Phaethornis major,a verificar,o gênero tem 1.148 registros no GenBank,,0,0
+A025,aves,Trochilidae,Phaethornis margarettae,a verificar,"nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 1.148 registros no GenBank; só dados brutos: 4 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A026,aves,Picidae,Piculus paraensis,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A027,aves,Picidae,Piculus polyzonus,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A028,aves,Psophiidae,Psophia dextralis,a verificar,o nome aparece em 2 registro(s) do GenBank fora do campo Organism; o gênero tem 1.606 registros no GenBank,,0,0
+A029,aves,Psophiidae,Psophia interjecta,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 1.606 registros no GenBank,,0,0
+A030,aves,Psophiidae,Psophia obscura,a verificar,o gênero tem 1.606 registros no GenBank,,0,0
+A031,aves,Thamnophilidae,Pyriglena pernambucensis,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A032,aves,Psittacidae,Pyrrhura anerythra,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A033,aves,Psittacidae,Pyrrhura coerulescens,a verificar,"há sequências só sob nome alternativo (BOLD: Sporophila caerulescens, Pyrrhula caerulescens)","Sporophila caerulescens, Pyrrhula caerulescens",39,72
+A034,aves,Psittacidae,Pyrrhura pallescens,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A035,aves,Scleruridae,Sclerurus cearensis,a verificar,o gênero tem 749 registros no GenBank,,0,0
+A036,aves,Scleruridae,Sclerurus macconnelli,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 749 registros no GenBank,,0,0
+A037,aves,Rhinocryptidae,Scytalopus gonzagai,a verificar,"o gênero tem 764 registros no GenBank; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A038,aves,Thraupidae,Sporophila beltoni,a verificar,"o gênero tem 1.390 registros no GenBank; só dados brutos: 18 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A039,aves,Trogonidae,Trogon muriciensis,a verificar,o gênero tem 1.779 registros no GenBank,,0,0
+A040,aves,Accipitridae,Urubitinga coronata,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A041,aves,Vireonidae,Vireo gracilirostris,a verificar,o gênero tem 3.251 registros no GenBank,,0,0
+A042,aves,Dendrocolaptidae,Xiphocolaptes carajaensis,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A043,mamiferos,Caviidae,Cavia intermedia,a verificar,o gênero tem 119.681 registros no GenBank,,0,0
+A044,mamiferos,Cricetidae,Hylaeamys oniscus,a verificar,o gênero tem 702 registros no GenBank; sinônimos buscados: Oryzomys oniscus,Oryzomys oniscus,0,0
+A045,mamiferos,Cebidae,Leontopithecus caissara,a verificar,o gênero tem 568 registros no GenBank,,0,0
+A046,mamiferos,Felidae,Leopardus braccatus,a verificar,o gênero tem 87.684 registros no GenBank,,0,0
+A047,mamiferos,Felidae,Leopardus munoai,a verificar,o nome aparece em 1 registro(s) do GenBank fora do campo Organism; nome não reconhecido no GBIF (sinônimos não conferidos); o gênero tem 87.684 registros no GenBank,,0,0
+A048,mamiferos,Didelphidae,Monodelphis vossi,a verificar,o gênero tem 80.338 registros no GenBank,,0,0
+A049,mamiferos,Cricetidae,Oxymycterus caparaoe,a verificar,o gênero tem 615 registros no GenBank; sinônimos buscados: Oxymycterus caparoae,Oxymycterus caparoae,0,0
+A050,repteis,Alopoglossidae,Alopoglossus collii,a verificar,nome não encontrado no CTFB (sinônimos não conferidos); o gênero tem 525 registros no GenBank,,0,0
+A051,repteis,Teiidae,Ameivula cipoensis,a verificar,o gênero tem 975 registros no GenBank,,0,0
+A052,repteis,Amphisbaenidae,Amphisbaena acangaoba,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A053,repteis,Amphisbaenidae,Amphisbaena arda,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A054,repteis,Amphisbaenidae,Amphisbaena carvalhoi,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A055,repteis,Amphisbaenidae,Amphisbaena heathi,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A056,repteis,Amphisbaenidae,Amphisbaena kiriri,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A057,repteis,Amphisbaenidae,Amphisbaena littoralis,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A058,repteis,Amphisbaenidae,Amphisbaena metallurga,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A059,repteis,Amphisbaenidae,Amphisbaena nigricauda,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A060,repteis,Amphisbaenidae,Amphisbaena persephone,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A061,repteis,Amphisbaenidae,Amphisbaena sanctaeritae,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A062,repteis,Amphisbaenidae,Amphisbaena supernumeraria,a verificar,o gênero tem 867 registros no GenBank,,0,0
+A063,repteis,Dipsadidae,Atractus caete,a verificar,o gênero tem 1.102 registros no GenBank,,0,0
+A064,repteis,Dipsadidae,Atractus ronnie,a verificar,o gênero tem 1.102 registros no GenBank,,0,0
+A065,repteis,Dipsadidae,Atractus thalesdelemai,a verificar,o gênero tem 1.102 registros no GenBank; sinônimos buscados: Atractus kangueryensis,Atractus kangueryensis,0,0
+A066,repteis,Viperidae,Bothrops germanoi,a verificar,o gênero tem 13.596 registros no GenBank,,0,0
+A067,repteis,Viperidae,Bothrops jabrensis,a verificar,o gênero tem 13.596 registros no GenBank,,0,0
+A068,repteis,Dipsadidae,Phalotris multipunctatus,a verificar,o gênero tem 6.959 registros no GenBank,,0,0
+A069,repteis,Dipsadidae,Philodryas livida,a verificar,o gênero tem 2.504 registros no GenBank; sinônimos buscados: Platyinion lividum,Platyinion lividum,0,0
+A070,repteis,Leiosauridae,Urostrophus undulatus,a verificar,nome não reconhecido no GBIF (sinônimos não conferidos),,0,0
+A071,anfibios,Hylodidae,Crossodactylus boulengeri,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Calamobates boulengeri,Calamobates boulengeri,0,0
+A072,anfibios,Hylodidae,Crossodactylus dispar,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Crossodactylus fuscigula,Crossodactylus fuscigula,0,0
+A073,anfibios,Hylodidae,Crossodactylus franciscanus,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A074,anfibios,Hylodidae,Hylodes glaber,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Elosia glabra, Elosia pulchra, Hylodes glabrus, Hylodes pulcher","Elosia glabra, Elosia pulchra, Hylodes glabrus, Hylodes pulcher",0,0
+A075,anfibios,Hylodidae,Hylodes mertensi,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Elosia mertensi,Elosia mertensi,0,0
+A076,anfibios,Phyllomedusidae,Phrynomedusa vanzolinii,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A077,anfibios,Hylidae,Sphaenorhynchus bromelicola,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A078,aves,Trochilidae,Campylopterus calcirupicola,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A079,aves,Thamnophilidae,Clytoctantes atrogularis,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 2 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A080,aves,Rhynchocyclidae,Cnipodectes superrufus,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A081,aves,Thraupidae,Conothraupis mesoleuca,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Rhynchothraupis mesoleuca,Rhynchothraupis mesoleuca,0,0
+A082,aves,Troglodytidae,Cyphorhinus griseolateralis,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A083,aves,Thamnophilidae,Formicivora erythronotos,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 2 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A084,aves,Trochilidae,Glaucis dohrnii,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Ramphodon dohrnii, Trochilus dohrnii","Ramphodon dohrnii, Trochilus dohrnii",0,0
+A085,aves,Rhynchocyclidae,Hemitriccus kaempferi,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A086,aves,Rhynchocyclidae,Hemitriccus mirandae,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 2 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A087,aves,Tityridae,Iodopleura pipra,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A088,aves,Accipitridae,Leptodon forbesi,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A089,aves,Cotingidae,Lipaugus conditus,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Tijuca condita; só dados brutos: 2 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",Tijuca condita,0,0
+A090,aves,Trochilidae,Lophornis gouldii,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Ornismya gouldii,Ornismya gouldii,0,0
+A091,aves,Rhinocryptidae,Merulaxis stresemanni,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A092,aves,Thraupidae,Nemosia rourei,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A093,aves,Cracidae,Ortalis remota,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A094,aves,Tyrannidae,Phyllomyias reiseri,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 2 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A095,aves,Rhynchocyclidae,Phylloscartes ceciliae,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A096,aves,Rhynchocyclidae,Phylloscartes roquettei,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A097,aves,Thamnophilidae,Terenura sicki,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A098,aves,Furnariidae,Thripophaga macroura,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 1 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A099,aves,Psittacidae,Touit melanonotus,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 27 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A100,aves,Psittacidae,Touit surdus,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; só dados brutos: 3 registro(s) de leituras no SRA, nenhuma sequência montada no BOLD ou no GenBank",,0,0
+A101,mamiferos,Pitheciidae,Callicebus barbarabrownae,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A102,mamiferos,Cricetidae,Gyldenstolpia planaltensis,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A103,mamiferos,Cricetidae,Juscelinomys candango,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A104,repteis,Dipsadidae,Apostolepis arenaria,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A105,repteis,Dipsadidae,Apostolepis phillipsi,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Apostolepis phillipsae,Apostolepis phillipsae,0,0
+A106,repteis,Dipsadidae,Apostolepis quirogai,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A107,repteis,Dipsadidae,Apostolepis striata,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A108,repteis,Dipsadidae,Apostolepis thalesdelemai,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A109,repteis,Dipsadidae,Apostolepis vittata,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Apostolepis roncadori,Apostolepis roncadori,0,0
+A110,repteis,Gymnophthalmidae,Bachia didactyla,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A111,repteis,Gymnophthalmidae,Bachia psamophila,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A112,repteis,Dipsadidae,Caaeteboia gaeli,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A113,repteis,Dipsadidae,Calamodontophis ronaldoi,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Calamodontophis dorsolineatus,Calamodontophis dorsolineatus,0,0
+A114,repteis,Dipsadidae,Ditaxodon taeniatus,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Philodryas taeniatus,Philodryas taeniatus,0,0
+A115,repteis,Dipsadidae,Echinanthera cephalomaculata,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A116,repteis,Teiidae,Glaucomastix itabaianensis,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A117,repteis,Phyllodactylidae,Gymnodactylus vanzolinii,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A118,repteis,Gymnophthalmidae,Heterodactylus lundii,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A119,repteis,Gymnophthalmidae,Heterodactylus septentrionalis,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A120,repteis,Amphisbaenidae,Leposternon kisteumacheri,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Amphisbaena kisteumacheri,Amphisbaena kisteumacheri,0,0
+A121,repteis,Amphisbaenidae,Leposternon maximum,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Leposternon maximus, Amphisbaena maximus","Leposternon maximus, Amphisbaena maximus",0,0
+A122,repteis,Amphisbaenidae,Leposternon mineiro,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A123,repteis,Amphisbaenidae,Leposternon octostegum,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Amphisbaena octostegum, Lepidosternon octostegum","Amphisbaena octostegum, Lepidosternon octostegum",0,0
+A124,repteis,Amphisbaenidae,Leposternon scutigerum,sem DNA,"nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos; sinônimos buscados: Amphisbaena scutigera, Cephalopeltis cuvieri, Cephalopeltis scutigerua, Lepidosternon hemprichii, Lepidosternon scutigerum","Amphisbaena scutigera, Cephalopeltis cuvieri, Cephalopeltis scutigerua, Lepidosternon hemprichii, Lepidosternon scutigerum",0,0
+A125,repteis,Diploglossidae,Ophiodes enso,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A126,repteis,Gymnophthalmidae,Placosoma cipoense,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
+A127,repteis,Gymnophthalmidae,Placosoma limaverdorum,sem DNA,nenhuma sequência depositada no BOLD ou no GenBank sob este nome e os sinônimos conhecidos,,0,0
