@@ -28,7 +28,7 @@ baixar <- !isTRUE(arg("sem-baixar", FALSE))
 avisos <- character()
 
 # 1. Listas (todas, sempre: é barato) ------------------------------------------
-especies <- monta_listas(GRUPOS$grupo, baixar = baixar) |> aplica_ameaca_mma2026()
+especies <- monta_listas(GRUPOS$grupo, baixar = baixar)
 
 # 2. CTFB: sinônimos, UF, endemismo, ano ----------------------------------------
 ctfb <- tryCatch(atualiza_ctfb(GRUPOS$classe), error = function(e) {
@@ -58,6 +58,8 @@ gbif <- tryCatch(atualiza_gbif(select(candidatas, especie, classe, familia)), er
   ler_csv("data/gbif_sinonimos.csv", col_types = cols(.default = col_character()))
 })
 if (!is.null(gbif)) especies <- soma_sinonimos_gbif(especies, gbif)
+# Ameaça depois dos sinônimos: a Portaria casa também por sinônimo (R/ameaca.R)
+especies <- aplica_ameaca_mma2026(especies)
 gravar_csv(select(especies, -any_of("nome_aceito_ctfb")), "data/especies.csv")
 msg("Espécies: ", nrow(especies))
 bold_cob <- cobre_bold(especies, bold)

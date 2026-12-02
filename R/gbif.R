@@ -24,6 +24,17 @@ gbif_nomes <- function(especie, classe, familia) {
     # vira "a verificar" se continuar sem DNA.
     return(list(nomes = character(), situacao = "nao_reconhecido"))
   }
+  # Casamento aproximado: rejeita outro filo (Tachymenis ocellata -> o besouro
+  # Tachymenis ocularis) e outro gênero de outra família (Pyrrhura coerulescens,
+  # Psittacidae -> Pyrrhula caerulescens = Sporophila, Thraupidae). Passam grafia
+  # (Scinax pinimus -> pinima) e gênero mal escrito no GBIF (Adelophrnne).
+  # As famílias variam entre fontes (Dipsadidae/Colubridae): por isso o gênero.
+  # Filo, não classe: o GBIF não tem a classe Reptilia (usa Squamata etc.).
+  outra_classe <- !identical(m$phylum, "Chordata")
+  outro_genero <- !identical(word(m$canonicalName %||% "", 1), word(especie, 1)) && !identical(m$family, familia)
+  if (identical(m$matchType, "FUZZY") && (outra_classe || outro_genero)) {
+    return(list(nomes = character(), situacao = "nao_reconhecido"))
+  }
   nomes <- character()
   chave <- if (!is.null(m$acceptedUsageKey)) m$acceptedUsageKey else m$usageKey
   if (!is.null(m$species)) nomes <- c(nomes, m$species)

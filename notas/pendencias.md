@@ -29,12 +29,15 @@ Genômica e eDNA ficam fora; o SRA entra só como a marca "só dados brutos".
 
 ## Pipeline
 
-- [ ] **Casar a Portaria MMA 1.704/2026 por sinônimo e grafia** (`R/ameaca.R` casa só pelo nome):
-      ficam de fora *Leposternon maximus* (EN; no painel *L. maximum*), *Anisolepis undulatus* (VU;
-      *Urostrophus undulatus*?), *Bokermannohyla napolii* (VU; sinônimo de *B. ravida*), *Trinomys
-      minor* e *Platyrinchus niveigularis* (VU). Ver `notas/artigo-marcadores.md`, conferência das ameaçadas.
-- [ ] **Sinônimo errado:** *Pyrrhura coerulescens* recebe "Sporophila caerulescens, Pyrrhula
-      caerulescens" e por isso aparece com "sequências só sob nome alternativo".
+- [x] **Casar a Portaria MMA 1.704/2026 por sinônimo e grafia** (2026-12-02): `R/ameaca.R` casa
+      por sinônimo e pela tabela `data-raw/mma_portaria_1704_2026_nomes.csv`; a ameaça passou a ser
+      aplicada depois dos sinônimos em `scripts/atualiza.R`. Ganham categoria *Leposternon maximum*
+      (EN), *Urostrophus undulatus* (VU), *Bokermannohyla ravida* (VU, por *B. napolii*) e *Trinomys
+      albispinus* (VU (ssp.), por *T. minor*). Sem par: *Platyrinchus niveigularis* (VU), conferir.
+- [x] **Casamento aproximado do GBIF** (2026-12-02): só no mesmo gênero ou família, e no filo
+      Chordata. Saíram os sinônimos errados de *Pyrrhura coerulescens* (de *Sporophila
+      caerulescens*) e de *Tachymenis ocellata* (de um besouro, *Tachymenis ocularis*); as duas
+      voltam a "a verificar" na próxima atualização.
 - [ ] **Epíteto em gêneros antigos:** buscar no GenBank o epíteto dentro da família (como em
       `scripts/confere_amostra.R`) e listar os nomes candidatos na observação, como sinal de "a
       verificar". Excluir candidatos que são espécies válidas da própria lista (ex.: *Mionectes

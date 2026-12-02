@@ -1,0 +1,3 @@
+taxon_portaria,especie_painel,parte,motivo
+Anisolepis undulatus,Urostrophus undulatus,FALSE,"mudança de gênero: a ReptiliaBR 2026 põe Anisolepis em Urostrophus (grilli, longicauda e undulatus); mesma autoria (Wiegmann 1834) e UF"
+Trinomys minor,Trinomys albispinus,TRUE,"o GBIF e a SBMz tratam T. minor como parte de T. albispinus (T. albispinus minor no GenBank)"

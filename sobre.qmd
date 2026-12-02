@@ -73,10 +73,13 @@ lista do grupo as traz (tartarugas marinhas, aves marinhas, cetáceos, sirênios
 - **GBIF Backbone** ([api.gbif.org](https://techdocs.gbif.org/en/openapi/v1/species)): para as
   espécies sem DNA sob o nome da lista, o nome aceito no GBIF e os sinônimos dele (pega
   transferências de gênero, como *Heterospizias meridionalis* / *Buteogallus meridionalis*). Se o
-  GBIF não reconhece o nome, nada é inventado: a espécie fica "a verificar".
+  GBIF não reconhece o nome, nada é inventado: a espécie fica "a verificar". O casamento aproximado
+  do GBIF só vale no mesmo gênero ou na mesma família (desde 2026-12-02).
 - **Categoria nacional de ameaça:** Portaria MMA nº 1.704, de 16/06/2026 (Lista Nacional Oficial
   das Espécies da Fauna Ameaçadas de Extinção, Anexo I), extraída do PDF publicado no DOU. Espécie
-  com só subespécies listadas aparece como "categoria (ssp.)". Quando a espécie não consta da
+  com só subespécies listadas aparece como "categoria (ssp.)". Nome da portaria diferente do da
+  lista casa por sinônimo ou por uma tabela feita à mão (`data-raw/mma_portaria_1704_2026_nomes.csv`,
+  com o motivo de cada caso). Quando a espécie não consta da
   portaria, mantêm-se as categorias DD/NT/LC das avaliações citadas pelas listas (MMA 2022 para
   anfíbios, MMA 2023 para mamíferos).
 - Mapa: malha de UFs do [IBGE](https://servicodados.ibge.gov.br/api/docs/malhas) (qualidade mínima).
