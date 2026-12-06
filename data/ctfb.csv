@@ -3934,7 +3934,8 @@ taxonID,genus,specificEpithet,scientificNameAuthorship,namePublishedInYear,taxon
 27318,Microsciurus,flaviventer,"(Gray, 1867)",1867,accepted,,BR-AC;BR-AM,NÃO,Mammalia,Microsciurus flaviventer
 42277,Mimon,bennettii,"(J. E. Gray, 1838)",1838,accepted,,BR-AM;BR-AP;BR-BA;BR-DF;BR-ES;BR-GO;BR-MG;BR-MS;BR-MT;BR-PI;BR-PR;BR-RJ;BR-RO;BR-SC;BR-SP;BR-TO,NÃO,Mammalia,Mimon bennettii
 49053,Mirounga,leonina,"(Linnaeus, 1758)",1758,accepted,,BR-PE;BR-PR;BR-RJ;BR-RS;BR-SC,NÃO,Mammalia,Mirounga leonina
-29444,Molossops,neglectus,"Williams & Genoways, 1980",1980,accepted,,BR-ES;BR-MG;BR-PA;BR-PR;BR-RJ;BR-RS;BR-SC;BR-SP,NÃO,Mammalia,Molossops neglectus
+29444,Molossops,neglectus,"Williams & Genoways, 1980",1980,accepted,,BR-PA,NÃO,Mammalia,Molossops neglectus
+265861,Molossops,olrogi,"Gregorin, Garbino, Moras, Passos, Paes, Lima, Sousa, Domingues, Lim & Bárquez, 2026",2026,accepted,,BR-ES;BR-MG;BR-PR;BR-RJ;BR-RS;BR-SC;BR-SP,NÃO,Mammalia,Molossops olrogi
 45271,Molossops,temminckii,"(Burmeister, 1854)",1854,accepted,,BR-AM;BR-BA;BR-CE;BR-DF;BR-GO;BR-MA;BR-MG;BR-MS;BR-MT;BR-PB;BR-PE;BR-PI;BR-PR;BR-RR;BR-SP;BR-TO,NÃO,Mammalia,Molossops temminckii
 28891,Molossus,aztecus,"Saussure, 1860",1860,accepted,,BR-AM;BR-BA;BR-CE;BR-MG;BR-MS;BR-PB;BR-PE;BR-PI;BR-RJ;BR-SP,NÃO,Mammalia,Molossus aztecus
 91638,Molossus,coibensis,"Allen, 1904",1904,accepted,,BR-BA;BR-MA;BR-MG;BR-MS;BR-SP,NÃO,Mammalia,Molossus coibensis
@@ -4163,8 +4164,8 @@ taxonID,genus,specificEpithet,scientificNameAuthorship,namePublishedInYear,taxon
 64550,Proechimys,roberti,"Thomas, 1901",1901,accepted,,,,Mammalia,Proechimys roberti
 56625,Proechimys,simonsi,"Thomas, 1900",1900,accepted,,BR-AC;BR-AM;BR-RO,NÃO,Mammalia,Proechimys simonsi
 78919,Proechimys,steerei,"Goldman, 1911",1911,accepted,,BR-AC;BR-AM;BR-MT;BR-PA;BR-RO,NÃO,Mammalia,Proechimys steerei
-50958,Promops,centralis,"Thomas, 1915",1915,accepted,,,NÃO,Mammalia,Promops centralis
-39582,Promops,nasutus,"(Spix, 1823)",1823,accepted,,BR-AL;BR-BA;BR-CE;BR-ES;BR-MG;BR-MS;BR-PB;BR-PE;BR-PI;BR-PR;BR-RJ;BR-RN;BR-RR;BR-RS;BR-SC;BR-SP,NÃO,Mammalia,Promops nasutus
+50958,Promops,centralis,"Thomas, 1915",1915,accepted,,BR-AC;BR-AM;BR-MS;BR-PA,NÃO,Mammalia,Promops centralis
+39582,Promops,nasutus,"(Spix, 1823)",1823,accepted,,BR-AM;BR-BA;BR-CE;BR-ES;BR-MG;BR-MS;BR-PA;BR-PE;BR-PI;BR-PR;BR-RJ;BR-RN;BR-RR;BR-RS;BR-SC;BR-SP,NÃO,Mammalia,Promops nasutus
 89075,Pseudorca,crassidens,"(Owen, 1846)",1846,accepted,,,,Mammalia,Pseudorca crassidens
 88932,Pseudoryzomys,simplex,"(Winge, 1887)",1887,accepted,,BR-AM;BR-AP;BR-BA;BR-GO;BR-MG;BR-MS;BR-MT;BR-PE;BR-SP;BR-TO,NÃO,Mammalia,Pseudoryzomys simplex
 212582,Pteronotus,alitonus,"A. Pavan, Bobrowiec & Percequillo, 2018",2018,accepted,,BR-AM;BR-AP;BR-PA,NÃO,Mammalia,Pteronotus alitonus
