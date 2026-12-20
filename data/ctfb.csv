@@ -3770,6 +3770,7 @@ taxonID,genus,specificEpithet,scientificNameAuthorship,namePublishedInYear,taxon
 203881,Holochilus,oxe,"Prado, Knowles & Percequillo, 2021",2021,accepted,,BR-AL;BR-CE;BR-PE,SIM,Mammalia,Holochilus oxe
 67601,Holochilus,sciureus,"Wagner, 1842",1842,accepted,,BR-GO;BR-MG;BR-PA;BR-PI;BR-SP;BR-TO,SIM,Mammalia,Holochilus sciureus
 28840,Holochilus,vulpinus,"(Brants, 1827)",1827,synonym,84345,BR-RS,NÃO,Mammalia,Holochilus vulpinus
+265918,Homo,sapiens,"Linnaeus, 1758",1758,accepted,,BR-AC;BR-AL;BR-AM;BR-AP;BR-BA;BR-CE;BR-DF;BR-ES;BR-GO;BR-MA;BR-MG;BR-MS;BR-MT;BR-PA;BR-PB;BR-PE;BR-PI;BR-PR;BR-RJ;BR-RN;BR-RO;BR-RR;BR-RS;BR-SC;BR-SE;BR-SP;BR-TO,NÃO,Mammalia,Homo sapiens
 237315,Hsunycteris,pattoni,"Woodman & Timm, 2006",2006,accepted,,BR-AM,NÃO,Mammalia,Hsunycteris pattoni
 69028,Hsunycteris,thomasi,"(J. A. Allen, 1904)",1904,accepted,,BR-AC;BR-AM;BR-AP;BR-MA;BR-MT;BR-PA;BR-RO;BR-RR;BR-TO,NÃO,Mammalia,Hsunycteris thomasi
 40693,Hydrochoerus,hydrochaeris,"(Linnaeus, 1766)",1766,accepted,,BR-AC;BR-AL;BR-AM;BR-AP;BR-BA;BR-CE;BR-DF;BR-ES;BR-GO;BR-MA;BR-MG;BR-MS;BR-MT;BR-PA;BR-PB;BR-PE;BR-PI;BR-PR;BR-RJ;BR-RN;BR-RO;BR-RR;BR-RS;BR-SC;BR-SE;BR-SP;BR-TO,NÃO,Mammalia,Hydrochoerus hydrochaeris
